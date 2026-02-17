@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="script.js"></script>
+</head>
+<body onload="generateStock()">
+    <h4>Supermarket Stock Checker</h4>
+    <p>Click the dropdown to check the amount of items in the inventory</p>
+    <label for="stockItem">Select an item</label>
+    <select name="stockItem" id="stockItem">
+        <option value="carrots">Carrots</option>
+        <option value="apples">Apples</option>
+        <option value="bananas">Bananas</option>
+        <option value="mangoes">Mangoes</option>
+    </select>
+    <br>
+    <br>
+    <button type="button" onclick="getValue()">Check</button>
+    <br>
+    <p id="item"></p>
+    <p id="amount"></p>
+</body>
+</html>
